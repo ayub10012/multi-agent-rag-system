@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Uploaded data
+uploads/
+
+# Vector database
+vector_index/
+
+# OS files
+.DS_Store
+Thumbs.db
